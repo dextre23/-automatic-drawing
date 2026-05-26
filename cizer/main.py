@@ -1,6 +1,4 @@
 import sys
-import os
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'cizer'))
 from PySide6.QtCore import Qt, QTimer
 from PySide6.QtGui import QPalette, QColor
 from PySide6.QtWidgets import QApplication
@@ -47,3 +45,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
