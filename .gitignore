@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.whl
+*.egg-info/
+
+# PyInstaller build
+cizer/build/
+cizer/*.spec
+cizer/*.manifest
+
+# User config (contains local paths)
+config.json
+
+# C++ compiled DLL (source is tracked)
+*.dll
+*.lib
+*.exp
+*.obj
+
+# Weights (download separately)
+cizer/weights/netG.pth
+cizer/weights/improved.bin
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
